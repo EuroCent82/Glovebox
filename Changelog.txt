@@ -1,3 +1,9 @@
+[b]Glovebox 1.0.4[/b]
+Die Spielerkennung schreibt die Spielerdatei nur, wenn sich die Kennung ändert. Solange sie gleich bleibt, wird seltener gesucht. Die Fahrzeugbeobachtung läuft höchstens etwa einmal je Sekunde.
+Braucht [b]PineLoader 1.1.0-alpha[/b].
+Player identification writes the player file only when the id changes. While it stays the same, the search runs less often. Vehicle observation runs at most about once a second.
+Needs [b]PineLoader 1.1.0-alpha[/b].
+
 [b]Glovebox 1.0.3[/b]
 [b]Speichern[/b] von [code]glovebox.json[/code] läuft asynchron und entprellt. Spieler-Identifikation stabilisiert, Maus-Hook optimiert und Spielbindungen an die aktuelle Spielversion angepasst.
 [b]Saving[/b] of [code]glovebox.json[/code] is asynchronous and debounced. Player identification stabilized, mouse hook optimized, and game bindings updated for the current game version.
